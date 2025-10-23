@@ -1,0 +1,31 @@
+#scf-form {
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 15px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+#scf-form input,
+#scf-form textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+#scf-form button {
+  background: #0073aa;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+#scf-form button:hover {
+  background: #005f8d;
+}
+#scf-response {
+  margin-top: 10px;
+  font-weight: bold;
+}
